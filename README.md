@@ -2,10 +2,10 @@
 
 # Jadir Junior
 
-### Backend Engineer · IoT Systems · Distributed Architecture
+### Fullstack Engineer · IoT & Distributed Systems · Event-Driven Architecture
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jadir-junior)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/JadirJunior)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jadir-junior)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/JadirJunior)
 
 </div>
 
@@ -13,91 +13,88 @@
 
 ## About
 
-Backend engineer focused on distributed systems and IoT platforms. Currently architecting **SimpIoT** — a multi-tenant, event-driven platform for large-scale IoT device management — applying DDD, EDA, Kafka-based messaging, and custom MQTT brokering to deliver high-availability, real-time telemetry pipelines.
+Fullstack engineer with a strong focus on backend architecture and IoT systems. I build scalable, event-driven platforms — from device-layer communication to real-time dashboards — with hands-on experience designing multi-tenant SaaS products, distributed messaging pipelines, and RBAC-based access control models.
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+<div>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+</div>
+
+### Frontend
+<div>
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+</div>
+
+### Backend & Runtime
+<div>
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</div>
+
+### Messaging & Event Streaming
+<div>
+
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-3C5280?style=for-the-badge&logo=mqtt&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-FF4500?style=for-the-badge&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+</div>
+
+### Databases
+<div>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+</div>
+
+### Observability & Infra
+<div>
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</div>
 
 ---
 
 ## 🚀 Featured Project — SimpIoT
 
-> **Sensor Integration and Monitoring Platform for Internet of Things**  
-> A production-grade, multi-tenant IoT management platform built for high availability and horizontal scalability.
+> **Sensor Integration and Monitoring Platform for Internet of Things**
 
-**What it does:** Centralizes the orchestration, monitoring, and management of IoT ecosystems. Acts as a hardware-agnostic middleware layer, integrating heterogeneous devices through standardized protocols and delivering real-time telemetry to dynamic dashboards and rule-based alert systems.
+A production-grade, multi-tenant IoT platform for centralized orchestration, real-time telemetry and device management at scale.
 
-**Architecture highlights:**
+**Key competencies applied:**
 
-- **Multi-tenant isolation** — Full logical segregation of data, devices, and identities by organization key
-- **Hierarchical RBAC** — Three-tier governance model (System Admin → Tenant Manager → Scenario Manager)
-- **Event-Driven + DDD** — Domain-Driven Design organizing bounded contexts; Event-Driven Architecture for asynchronous data pipelines
-- **Custom MQTT Broker** — Proprietary broker with dynamic auth aligned to the multi-tenant model, supporting `gateway`, `node`, and `self` device topologies (LoRa, Zigbee, ESP-Now)
-- **Kafka Backbone** — Decoupled event transport across Ingestion, Automation, Delivery, and Rules services
-- **BullMQ Scheduler** — Temporal job orchestration (command scheduling, batch persistence, DLQ with exponential retry)
-- **PostgreSQL with table partitioning** — Time-based partitioning on the `Measure` table for query performance at scale
-- **Observability Stack** — Prometheus metrics per service + Grafana dashboards + Loki structured log aggregation
-
-**Async service pipeline:**
-
-```
-Device → MQTT Broker → [Ingestion] → Kafka → [Automation] → BullMQ → PostgreSQL
-                                           → [Rules Engine] → Alerts / Webhooks
-                                           → [Delivery] → Commands back to Device
-```
-
-**Stack:**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-3C5280?style=flat-square&logo=mqtt&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-FF4500?style=flat-square&logo=bull&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-
----
-
-## 🛠 Technology Stack
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-
-**Backend & Runtime**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=postman&logoColor=white)
-
-**Messaging & Event Streaming**
-
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-3C5280?style=flat-square&logo=mqtt&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-FF4500?style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-**Observability**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-F5A623?style=flat-square&logo=grafana&logoColor=white)
-
-**Architecture & Patterns**
-
-```
-Domain-Driven Design (DDD)   ·   Event-Driven Architecture (EDA)
-Multi-Tenant SaaS            ·   RBAC with hierarchical governance
-Horizontal Scalability       ·   Dead Letter Queue (DLQ) strategies
-Pub/Sub Messaging            ·   Table Partitioning for time-series data
-```
+| Area | Technologies |
+|---|---|
+| Event Streaming | Apache Kafka · BullMQ · Dead Letter Queue |
+| Device Communication | Custom MQTT Broker · RBAC Auth · LoRa · Zigbee |
+| Persistence | PostgreSQL (partitioned) · Redis |
+| Observability | Prometheus · Grafana · Loki |
+| Architecture | DDD · EDA · Multi-Tenant SaaS · RBAC |
 
 ---
 
@@ -105,7 +102,7 @@ Pub/Sub Messaging            ·   Table Partitioning for time-series data
 
 <div align="center">
 
-![Jadir Junior Stats](https://github-readme-stats.vercel.app/api?username=JadirJunior&show_icons=true&theme=radical&hide_border=true&rank_icon=github)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JadirJunior&show_icons=true&theme=radical&hide_border=true&rank_icon=github)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JadirJunior&theme=radical&hide_border=true&layout=compact)
 
