@@ -7,7 +7,6 @@
 I build platforms end to end, from the firmware on an ESP32 to the dashboard in the browser.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jadir-junior)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/JadirJunior)
 [![SimpIoT](https://img.shields.io/badge/SimpIoT-0F766E?style=for-the-badge&logo=internetofthings&logoColor=white)](https://simpiot.com.br)
 
 </div>
@@ -56,16 +55,7 @@ Open-source ESP32 library (Arduino / PlatformIO) that connects devices to SimpIo
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=JadirJunior&show_icons=true&theme=radical&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
-<a href="https://leetcode.com/JadirJunior"><img src="https://leetcard.jacoblin.cool/JadirJunior?theme=dark&font=Roboto" height="165" alt="LeetCode stats" /></a>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JadirJunior/JadirJunior/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JadirJunior/JadirJunior/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/JadirJunior/JadirJunior/output/github-snake.svg" />
-</picture>
+<img src="https://streak-stats.demolab.com?user=JadirJunior&theme=radical&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
